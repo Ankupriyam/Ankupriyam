@@ -23,9 +23,9 @@
 
 🏆 **ICPC Prelims 2026:** Secured **749th rank globally** and **3rd rank in college**.
 
-📈 **LeetCode Rating:** ~2000+
+📈 **LeetCode Rating:** ~2100+
 
-📈 **Codeforces Rating:** ~1400+
+📈 **Codeforces Rating:** ~1450+
 
 📈 **Codechef Rating:** ~1650+
 
